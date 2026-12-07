@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>modern_hud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud" class="hidden">
+        <div id="compass-wrap">
+            <div class="compass">
+                <div class="tape" id="tape"></div>
+                <div class="needle"></div>
+            </div>
+            <div class="location">
+                <span id="street">—</span>
+                <span class="dot"></span>
+                <span id="zone" class="muted">—</span>
+            </div>
+        </div>
+
+        <div id="status"></div>
+
+        <div id="vehicle">
+            <div class="speed-row">
+                <div class="gear" id="gear">N</div>
+                <div class="speed">
+                    <span id="speed">000</span>
+                    <small id="unit">KM/H</small>
+                </div>
+            </div>
+            <div class="rpm"><div class="rpm-fill" id="rpm"></div></div>
+            <div class="veh-row">
+                <div class="fuel">
+                    <svg viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M4 10h10M14 9h2.5L19 11.5V17a1.5 1.5 0 0 1-3 0v-3h-2"/></svg>
+                    <div class="fuel-bar"><div class="fuel-fill" id="fuel"></div></div>
+                    <span id="fuel-text">100</span>
+                </div>
+                <div class="belt" id="belt" title="Emniyet kemeri">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M7 21v-6a5 5 0 0 1 10 0v6M8.5 10.5l8 9"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
